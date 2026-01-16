@@ -1,6 +1,4 @@
 -- Creates the database, table and seeds 10 clients
-CREATE DATABASE IF NOT EXISTS clients;
-USE clients;
 
 CREATE TABLE IF NOT EXISTS clients (
   id INT AUTO_INCREMENT PRIMARY KEY,

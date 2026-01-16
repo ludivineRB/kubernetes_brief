@@ -24,6 +24,15 @@ spec:
           volumeMounts:
             - name: mysql-storage
               mountPath: /var/lib/mysql
+            - name: msql-init
+              mountPath: /docker-entrypoint-initdb.d
+      volumes:
+        - name: msql-init
+          configMap:
+            name: mysql-init
+            items:
+              - key: init.sql
+                path: init.sql
   volumeClaimTemplates:
     - metadata:
         name: mysql-storage

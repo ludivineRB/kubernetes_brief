@@ -8,6 +8,25 @@ from .database import engine, get_db
 from .models import Base, Client
 from .schemas import ClientCreate, ClientRead
 
+import time
+from sqlalchemy.exc import OperationalError
+
+# def wait_for_db(engine, retries=10, delay=5):
+#     for i in range(retries):
+#         try:
+#             engine.connect()
+#             print("DB ready!")
+#             return
+#         except OperationalError:
+#             print(f"DB not ready, retrying in {delay}s...")
+#             time.sleep(delay)
+#     raise Exception("Cannot connect to DB")
+
+# @app.on_event("startup")
+# def startup():
+#     wait_for_db(engine)
+#     Base.metadata.create_all(bind=engine)
+
 ROOT_PATH = os.getenv("ROOT_PATH", "")
 
 app = FastAPI(title="Clients API", version="1.0.0", root_path=ROOT_PATH)
