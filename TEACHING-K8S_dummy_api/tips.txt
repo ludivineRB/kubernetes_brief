@@ -1,0 +1,21 @@
+ 5401  cd TEACHING-K8S_dummy_api
+ 5402  code .
+ 5403  docker build -t app .
+ 5404  docker run - p 8000:
+ 5405  docker run - p 8000:8000 app
+ 5406  docker run -p 8000:8000 app
+ 5407* cd ..
+ 5408* cd TEACHING-K8S_dummy_db
+ 5409* code .
+ 5410* cd ..
+ 5411* sudo snap install kubectl --classic\ncurl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64\nsudo install minikube-linux-amd64 /usr/local/bin/minikube
+ 5412* docker build -t mydb .
+ 5413* docker run mydb
+ 5414* docker build -t mydb .
+ 5415* docker run mydb
+ 5416* mysql.default.svc.cluster.local\n
+ 5417* db.default.svc.cluster.local\n
+ 5418  minikube service api\n
+ 5419  minikube profile list\n
+ 5420  minikube start --driver=docker\n
+ 5421  kubectl get nodes\n
